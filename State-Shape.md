@@ -15,15 +15,23 @@ store = {
   },
 
   reviews:{
+
     reviewId: {
+
             reviewData
+
         }
 
   },
 
   bookings: {
+
       bookingId: {
+
           bookingData
+
       }
+
   }
+
 }
