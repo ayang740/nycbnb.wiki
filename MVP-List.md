@@ -16,3 +16,8 @@ Welcome to the nycbnb wiki!
    - Logged in users can post reviews.
    - Logged in users can edit and delete their own reviews.
    - All users can view a sampling of the most recent reviews.
+
+## 5. Bookings
+   - Logged in users can book a stay at a spot.
+   - Logged in users can view their bookings.
+   - Logged in users can cancel their bookings.
