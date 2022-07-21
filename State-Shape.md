@@ -18,7 +18,9 @@ store = {
     reviewId: {
             reviewData
         }
+
   },
+
   bookings: {
       bookingId: {
           bookingData
