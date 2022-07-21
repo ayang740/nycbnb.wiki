@@ -7,13 +7,11 @@ store = {
           images: [image array]
       }
   },
-
   reviews:{
     reviewId: {
             reviewData
         }
   },
-
   bookings: {
       bookingId: {
           bookingData
