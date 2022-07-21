@@ -1,6 +1,7 @@
 store = {
 
   session: {},
+
   spots: {
       spotId: {
           spotData
