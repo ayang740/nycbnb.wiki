@@ -1,11 +1,9 @@
 store = {
-
   session: {},
-
   spots: {
       spotId: {
-          spotData
-          images: [image array]
+          spotData,
+          images: [image array],
       }
   },
   reviews:{
