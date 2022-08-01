@@ -1,17 +1,17 @@
 # API Routes
 
-##Users
+## Users
 - POST /users
-##Session
+## Session
 - GET /users
 - POST /users
 - DELETE /users
-##Spots
+## Spots
 - GET /spots
 - POST /spots
 - UPDATE /spots/:spotId
 - DELETE /users/:spotId
-##Reviews
+## Reviews
 - GET /reviews
 - POST /reviews
 - UPDATE /reviews/:reviewId
